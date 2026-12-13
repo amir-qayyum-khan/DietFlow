@@ -1,0 +1,48 @@
+# DietFlow — Daily Family Meal Scheduler
+
+> A 31-day Halal Family Meal Scheduler featuring 93 unique recipes (31 breakfasts, 31 lunches, 31 dinners) scaled for a balanced 5-person family with metric measurements, macro breakdowns, family health notes, and automated grocery lists.
+
+Web app: https://dietflow.swiftwf.com/
+Full recipe catalog: https://dietflow.swiftwf.com/llms-full.txt
+Sitemap: https://dietflow.swiftwf.com/sitemap.xml
+
+## Key Features
+
+- 31-day rotating halal family meal plan (zero fish, balanced nutrition, senior & expecting-member safety notes)
+- Interactive monthly calendar view with meal completion tracking and favorites
+- Automated grocery list generator with day-range scaling and aggregated metric quantities
+- Cuisines covered: Afghani, American / Mexican, Arabic / Middle Eastern, Asian / Continental, Bengali / South Asian, Central Asian / Uzbek, Continental, Continental / American, Continental / British, Egyptian, Filipino, Indian / Continental, Indian / Pakistani, Italian, Italian / American, Japanese-Halal, Kashmiri, Kashmiri / Central Asian, Kashmiri / Pakistani, Lebanese / Levantine, Levantine / Syrian, Mediterranean, Mediterranean / Continental, Mediterranean / Greek, Mexican, Mexican-Inspired, Middle Eastern, Middle Eastern / Lebanese, Middle Eastern / Mediterranean, Middle Eastern / North African, Middle Eastern-Fusion, Moroccan / North African, Pakistani, Pakistani / Indian, Palestinian / Levantine, Persian, Persian / Middle Eastern, South Asian, South Asian-Inspired, Southeast Asian, Southeast Asian / Thai, Southeast Asian / Vietnamese, Sri Lankan, Turkish, Turkish / Middle Eastern, Uzbek / Central Asian
+
+## Daily Overview
+
+- Day 1: Breakfast — Mediterranean Shakshuka with Whole Grain Toast | Lunch — Lahori Spiced Chicken & Yellow Lentil Bowl (Dal Murgh) | Dinner — Herb-Crusted Baked Chicken Breast with Lemon Flaxseed Quinoa & Roasted Zucchini
+- Day 2: Breakfast — Warm Apple Cinnamon Oatmeal with Crushed Walnuts & Honey | Lunch — Turkish Grilled Chicken Kofta Skewers with Cucumber Mint Raita & Bulgur | Dinner — Gentle Slow-Cooked Mutton & Spinach Stew (Palak Gosht) with Brown Rice
+- Day 3: Breakfast — Fluffy Spinach & Mushroom Egg Frittata with Sweet Potato Hash | Lunch — Lebanese Grilled Beef Kafta Bowls with Hummus & Cucumber Tomato Salad | Dinner — Soothing Lentil & Veggie Soup with Baked Chicken Tenders
+- Day 4: Breakfast — Protein-Packed Greek Yogurt Parfait with Mixed Berries & Chia Seeds | Lunch — Persian Saffron Chicken with Barberry Rice (Zereshk Polo) | Dinner — Baked Halal Beef Meatballs in Rustic Tomato Herb Gravy with Zucchini Noodles
+- Day 5: Breakfast — Turmeric Paneer Bhurji Wraps with Cool Mint Yogurt | Lunch — Malaysian Grilled Chicken Satay with Peanut Lime Sauce & Cucumber Rice | Dinner — One-Pot Moroccan Mutton Tagine with Chickpeas, Carrots & Couscous
+- Day 6: Breakfast — Savory Vegetable Besan Cheela (Chickpea Flour Pancakes) with Mint Chutney | Lunch — Greek Chicken Souvlaki Skewers with Tzatziki & Warm Flatbread | Dinner — Comforting Beef & Vegetable Shepherd's Pie with Mashed Cauliflower-Potato Top
+- Day 7: Breakfast — Toasted Whole Grain Bagels with Soft Scrambled Eggs, Herbed Labneh & Roasted Cherry Tomatoes | Lunch — Hyderabadi Chicken Dum Biryani with Cucumber Onion Raita | Dinner — Zesty Mexican Chicken Fajita Bowls with Black Beans, Corn & Brown Rice
+- Day 8: Breakfast — Hearty Banana Almond Butter Oatmeal Bowl with Chia Seeds | Lunch — Arabic Spiced Mutton Majboos (Kabsa) with Fresh Tomato Salsa (Daqqus) | Dinner — Lemon Herb Baked Chicken Breasts with Steamed Broccoli & Quinoa
+- Day 9: Breakfast — Creamy Mushroom & Herb Scrambled Eggs on Sprouted Wheat Toast | Lunch — Thai Green Curry Chicken with Bamboo Shoots, Eggplant & Jasmine Rice | Dinner — Traditional Pakistani Beef Shami Kebabs with Mint Chutney & Whole Wheat Roti
+- Day 10: Breakfast — Mediterranean Omelette Wrap with Feta, Spinach & Sun-Dried Tomatoes | Lunch — Indian Butter Chicken (Lightened Up Murgh Makhani) with Basmati Rice | Dinner — Baked Lime Chicken Soft Tacos with Cilantro-Lime Yogurt Cabbage Slaw & Hemp Seeds
+- Day 11: Breakfast — Warm Apple Pear Quinoa Porridge with Toasted Almonds | Lunch — Persian Herbed Lentil & Rice Pilaf (Adas Polo) with Spiced Chicken Skewers | Dinner — Hearty Beef & Red Bean Chili with Whole Grain Cornbread
+- Day 12: Breakfast — Mediterranean Egg & Veggie Muffins with Fresh Melon Slices | Lunch — Lebanese Chicken Shish Taouk with Garlic Labneh & Bulgur Wheat Pilaf | Dinner — Herb-Marinated Baked Chicken Thighs with Garlic Flaxseed Mash & Roasted Green Beans
+- Day 13: Breakfast — High-Protein Buckwheat & Oat Pancakes with Berry Compote | Lunch — Turkish Minced Beef Pide (Flatbread Pizza) with Arugula & Tomato Salad | Dinner — Soothing Chicken & Rice Congee (Arroz Caldo) with Ginger & Green Onions
+- Day 14: Breakfast — Shakshuka with Chickpeas & Whole Grain Pita Bread | Lunch — Pakistani Mutton Pulao with Spiced Raita & Fresh Salad | Dinner — Mediterranean Grilled Chicken Salad with Quinoa, Olives & Feta
+- Day 15: Breakfast — Banana & Spinach Green Power Smoothie Bowl with Granola Crunch | Lunch — Moroccan Spiced Baked Chicken Thighs with Chermoula Herb Sauce & Couscous | Dinner — Traditional Pakistani Mutton Haleem (Slow-Cooked Lentil & Meat Stew)
+- Day 16: Breakfast — Toasted English Muffins with Poached Eggs, Lemon Herb Labneh & Baby Spinach | Lunch — Middle Eastern Chicken Shawarma Rice Bowls with Garlic Yogurt & Pickled Cucumber | Dinner — Italian Baked Minced Beef & Lentil Bolognese with Whole Wheat Penne
+- Day 17: Breakfast — Fluffy Apple Blueberry Baked Oatmeal Squares with Yogurt Spoonful | Lunch — Southeast Asian Lemongrass Chicken Bowl with Steamed Broccoli & Brown Rice | Dinner — Turkish Minced Mutton Kebab Meatballs with Bulgur Pilaf & Sumac Onion Salad
+- Day 18: Breakfast — Mediterranean Labneh & Za'atar Flatbread Pizza with Cucumber Slices | Lunch — Indian Spiced Mutton & Lentil Curry (Dal Gosht) with Steamed Basmati Rice | Dinner — Lemon Garlic Grilled Chicken Breast with Sweet Potato Mash & Asparagus
+- Day 19: Breakfast — Savory Turkish Eggs (Cilbir) with Garlic Yogurt & Whole Grain Toast | Lunch — Mediterranean Grilled Chicken Bowls with Herb Couscous, Walnut Crumble & Greek Salad | Dinner — Mexican Chicken & Black Bean Enchilada Casserole with Brown Rice
+- Day 20: Breakfast — Warm Cinnamon Pear & Walnut Oatmeal Bowl | Lunch — Pakistani Chicken Karahi (Lightened Up) with Whole Wheat Roti & Salad | Dinner — Arabic Lentil & Vegetable Soup (Shorbat Adas) with Grilled Chicken Strips
+- Day 21: Breakfast — Greek Yogurt Bowl with Sliced Figs, Honey & Toasted Pecans | Lunch — Persian Herbed Meatballs (Kofteh Tabrizi Style) in Tomato Broth with Rice | Dinner — Baked Chicken Tenders with Sweet Potato Fries & Roasted Zucchini
+- Day 22: Breakfast — High-Protein Spinach & Mushroom Egg Frittata with Whole Wheat Toast | Lunch — Turkish Grilled Mutton Kofta with Hummus, Tabouleh & Pita | Dinner — Pakistani Chicken Handi (Creamy Tomato & Yogurt Curry) with Brown Rice
+- Day 23: Breakfast — Afghani Bolani (Potato & Herb Stuffed Whole Wheat Flatbread) with Mint Yogurt Dip | Lunch — Thai Red Curry Beef with Bamboo Shoots, Bell Peppers & Jasmine Rice | Dinner — Filipino Chicken Adobo with Garlic Brown Rice
+- Day 24: Breakfast — Sri Lankan Coconut Milk Oatmeal with Cardamom, Cinnamon & Fresh Mango | Lunch — Uzbek Beef Plov (Central Asian Pilaf with Caramelized Carrots & Golden Raisins) | Dinner — Lebanese Kibbeh Labaniyye (Lamb & Bulgur Dumplings in Garlicky Yogurt Broth)
+- Day 25: Breakfast — Egyptian Ful Medames (Spiced Fava Beans with Hard-Boiled Eggs & Whole Wheat Pita) | Lunch — Afghani Kabuli Pulao (Slow-Braised Lamb Rice with Caramelized Carrots, Raisins & Almonds) | Dinner — Filipino Chicken Tinola (Clear Ginger Broth with Chicken, Chayote & Baby Spinach) with Steamed Rice
+- Day 26: Breakfast — South Asian Semolina Upma with Mixed Vegetables, Roasted Peanuts & Coriander Chutney | Lunch — Palestinian Chicken Maqluba (Upside-Down Rice with Roasted Cauliflower & Eggplant) | Dinner — Kashmiri Rogan Josh (Slow-Cooked Lamb in Aromatic Yogurt Gravy) with Saffron Basmati Rice
+- Day 27: Breakfast — Whole Wheat Banana & Date Pancakes with Labneh Drizzle & Honey | Lunch — Japanese-Halal Teriyaki Chicken Bowl with Brown Rice, Sesame Broccoli & Edamame | Dinner — Central Asian Manti (Steamed Beef & Onion Dumplings) with Garlic Yogurt & Tomato Sauce
+- Day 28: Breakfast — Kashmiri Saffron-Almond Semolina Porridge (Sheer Mal Porridge) with Pistachios & Dried Fruits | Lunch — Lebanese Freekeh & Chicken Soup (Shorabt Freekeh bil Djaj) | Dinner — Turkish White Bean & Lamb Stew (Etli Kuru Fasulye) with Whole Wheat Bread
+- Day 29: Breakfast — Persian Rose Water & Pistachio Overnight Oats with Dried Figs & Saffron Milk | Lunch — Kashmiri Yakhni Pulao (Lamb Cooked in Fragrant Yogurt-Spice Broth) with Cucumber Raita | Dinner — Levantine Freekeh Pilaf with Spiced Ground Beef & Toasted Pine Nuts (Freekeh bil Hashweh)
+- Day 30: Breakfast — Warm Turmeric Golden Milk Oatmeal with Dates, Cardamom & Pistachio Crumble | Lunch — Bengali-Inspired Mustard Chicken Curry (Shorshe Murgi) with Brown Rice | Dinner — Afghani Lamb Shorwa (Clear Lamb & Chickpea Stew) with Whole Wheat Naan
+- Day 31: Breakfast — Whole Wheat Aloo Paratha (Potato-Stuffed Flatbread) with Mint Chutney & Mango Lassi | Lunch — Sri Lankan Red Lentil Dhal with Coconut Milk, Turmeric & Spiced Chicken Thighs over Brown Rice | Dinner — Japanese-Halal Chicken Shoyu Ramen (Rich Soy Broth, Tender Chicken, Bok Choy & Wheat Noodles)
